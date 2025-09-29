@@ -1,0 +1,33 @@
+/* Custom styles */
+.hire-me-items .thumb {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+.hire-me-items .thumb img {
+    width: 200px; /* Contrôle la taille de l'image */
+    height: 200px; /* Maintient un rapport d'aspect carré */
+    border-radius: 50%; /* Rend l'image parfaitement ronde */
+    object-fit: cover; /* S'assure que l'image couvre bien l'espace sans déformation */
+    border: 5px solid #fff; /* Ajoute une bordure blanche */
+    box-shadow: 0 0 15px rgba(0,0,0,0.1); /* Ajoute une ombre légère */
+}
+
+.hire-me-items .thumb a {
+    position: absolute;
+    right: -10px;
+    bottom: -10px;
+    height: 50px;
+    width: 50px;
+    background: #25D366; /* Couleur WhatsApp */
+    line-height: 50px;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 20px;
+    text-align: center;
+    border: 3px solid #fff;
+    z-index: 1;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
